@@ -1,4 +1,4 @@
-# Generovanie dlaždíc ofmozaiky
+# Generovanie dlaždíc Ortofotomozaika SR
 
 1. Stiahnúť časti Slovenska z https://www.geoportal.sk/sk/udaje/ortofotomozaika/ a rozbaliť do jedného adresára
 1. Vygenerovať vrt: `gdalbuildvrt -allow_projection_difference sk.vrt *.tif`
