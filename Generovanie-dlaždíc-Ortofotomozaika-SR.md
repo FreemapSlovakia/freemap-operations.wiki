@@ -1,5 +1,3 @@
-# Generovanie dlaždíc Ortofotomozaika SR
-
 1. Stiahnúť časti Slovenska z https://www.geoportal.sk/sk/udaje/ortofotomozaika/ a rozbaliť do jedného adresára
 1. Vygenerovať vrt: `gdalbuildvrt -allow_projection_difference sk.vrt *.tif`
 1. Pripraviť si sýstém na presnú reprojekciu z S-JTSK: https://www.geoportal.sk/files/gz/s-jtsk_jtsk03_v_qgis.pdf
