@@ -4,6 +4,8 @@ Cieľom tejto wiki je dokumentácia viac či menej interných návodov a postupo
 
 Táto wiki doplňuje [wiki.osm.org](https://wiki.openstreetmap.org) a nemá slúžiť ako jej nárada.
 
+Ak by ste mali čím do tejto wiki prispieť no nemáte práva, neváhajte nás prosím [kontaktovať](mailto:freemap@freemap.sk).
+
 ## Témy
 
 * [Generovanie dlaždíc Ortofotomozaika SR](./Generovanie-dlaždíc-Ortofotomozaika-SR)
