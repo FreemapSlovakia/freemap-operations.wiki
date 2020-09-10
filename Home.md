@@ -12,3 +12,4 @@ Ak by ste mali čím do tejto wiki prispieť no nemáte práva, neváhajte nás 
 * [Generovanie dlaždíc Ortofotomozaika SR](./Generovanie-dlaždíc-Ortofotomozaika-SR)
 * [Import (nie len) vodných tokov pomocou GRASS GIS](./Import-(nie-len)-vodných-tokov-pomocou-GRASS-GIS)
 * [Čo robíme s mapami bez OSM attribution](./Mapy-bez-OSM-attribution)
+* [Monitoring služieb](./Monitoring-služieb)
