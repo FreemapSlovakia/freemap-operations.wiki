@@ -1,5 +1,3 @@
-Prípady bez attribution sú uvedené [v google skupine osm_sk](https://groups.google.com/g/osm_sk/search?q=bez%20attribution).
-
 Mapa ktorá používa OSM údaje musí mať uvedený attribution text:
 
 > © prispievatelia OpenStreetMap.org
@@ -27,5 +25,7 @@ Ak attribution text chýba, dotyčnej osobe/organizácii posielame nasledovný e
 >
 > S pozdravom,
 > ...
+
+Ďalej je to vhodné zaevidovať tiež na stránke https://wiki.openstreetmap.org/wiki/Lacking_proper_attribution.
 
 O nájdení mapy bez attribution informujeme aj na [google skupine osm_sk](https://groups.google.com/g/osm_sk/search?q=bez%20attribution).
