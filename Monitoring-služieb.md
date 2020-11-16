@@ -1,4 +1,3 @@
 * PostgreSQL:
-  * fm2: https://epsilon.sk/freemap-statistiky/fm2-pg.html
-  * fm3: https://epsilon.sk/freemap-statistiky/fm3-pg.html
+  * fm3: https://www.freemap.sk/pgbadger/
 * Munin: https://b.freemap.sk/munin_fm/
