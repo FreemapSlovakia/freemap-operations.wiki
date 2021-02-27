@@ -9,40 +9,20 @@ Vaše 2% z dane nám pomôžu udržať v prevádzke hardvér, nami poskytované 
 
 **Údaje potrebné k poukázaniu podielu zaplatenej dane:**  
 
-<table>
-<tbody>
-<tr>
-<td>15 - IČO</td>
-<td>42173639</td>
-</tr>
-<tr>
-<td>16 - právna forma</td>
-<td>Občianske združenie</td>
-</tr>
-<tr>
-<td>17 - Obchodné meno (názov)</td>
-<td>Freemap Slovakia</td>
-</tr>
-<tr>
-<td>19 - Súpisné/orientačné číslo</td>
-<td>351</td>
-</tr>
-<tr>
-<td>20 - PSČ</td>
-<td>97232</td>
-</tr>
-<tr>
-<td>21 - Obec</td>
-<td>Chrenovec-Brusno</td>
-</tr>
-</tbody>
-</table>
+| Pole                          | Hodnota             |
+|-------------------------------|---------------------|
+| 15 - IČO                      | 42173639            |
+| 16 - právna forma             | Občianske združenie |
+| 17 - Obchodné meno (názov)    | Freemap Slovakia    |
+| 19 - Súpisné/orientačné číslo | 351                 |
+| 20 - PSČ                      | 97232               |
+| 21 - Obec                     | Chrenovec-Brusno    |
 
-Ak vypisujete vyhlásenie sami, zarovnajte IČO doprava.  
+Ak vypisujete vyhlásenie sami, zarovnajte IČO doprava.
+
+Pokiaľ ste zamestnanec, [tu si môžete stiahnuť tlačivá potrebné k poukázaniu 2% z dane](http://download.freemap.sk/Vyhlasenie-2percenta-2020.pdf). Za Freemap Slovakia sú údaje v tlačivách predvyplnené.  
 
 **Ďakujeme**  
 
 Tím freemap.sk  
-
-Pokiaľ ste zamestnanec, [tu si môžete stiahnuť tlačivá potrebné k poukázaniu 2% z dane](http://download.freemap.sk/Vyhlasenie-2percenta-2020.pdf). Za Freemap Slovakia sú údaje v tlačivách predvyplnené.  
 
