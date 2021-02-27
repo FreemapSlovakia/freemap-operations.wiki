@@ -22,7 +22,4 @@ Ak vypisujete vyhlásenie sami, zarovnajte IČO doprava.
 
 Pokiaľ ste zamestnanec, [tu si môžete stiahnuť tlačivá potrebné k poukázaniu 2% z dane](http://download.freemap.sk/Vyhlasenie-2percenta-2020.pdf). Za Freemap Slovakia sú údaje v tlačivách predvyplnené.  
 
-**Ďakujeme**  
-
-Tím freemap.sk  
-
+**Ďakujeme**
