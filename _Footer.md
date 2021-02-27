@@ -1,0 +1,1 @@
+<img src="https://www.freemap.sk/21a6cf9de58a795da1b4dc337536f66b.png" width="100" align="right"> Tím Freemap Slovakia
