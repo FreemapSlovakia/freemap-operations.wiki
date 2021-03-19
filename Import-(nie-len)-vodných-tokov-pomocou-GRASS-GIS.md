@@ -1,1 +1,0 @@
-TODO: spísať postup podľa https://groups.google.com/g/osm_sk/c/rhto9vPfb8U
